@@ -3,6 +3,7 @@
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\BlogController;
+use App\http\Controllers\ServiceController;
 
 /*
 |--------------------------------------------------------------------------
@@ -24,6 +25,10 @@ Route::get('/home', function () {
 Route::get('/about', function () {
     return view('about');
 });
+
+Route::get('service', [ServiceController::class,'index']);
+Route::get('/service/{id}',[ServiceController::class,'show']);
+Route::get('servicecreate', [ServiceController::class,'create']);
 
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
 

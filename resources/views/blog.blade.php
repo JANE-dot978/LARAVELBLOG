@@ -12,7 +12,7 @@
     <div class="grid md:grid-cols-3 gap-8">
         @foreach($blogs as $post)
         <div class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
-            <img src="https://source.unsplash.com/800x400/?coding,{{ $post->id }}" alt="Blog image" class="w-full h-48 object-cover">
+            
             <div class="p-6">
                 <span class="text-sm text-gray-500">{{ $post->created_at->format('F d, Y') }}</span>
                 <h3 class="text-xl font-semibold mt-2 mb-3">{{ $post->title }}</h3>
