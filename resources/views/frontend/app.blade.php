@@ -15,7 +15,8 @@
       <ul class="flex space-x-6 text-gray-700">
         <li><a href="/" class="hover:text-indigo-600">Home</a></li>
         <li><a href="/blog" class="hover:text-indigo-600 font-semibold">Blog</a></li>
-        <li><a href="/service" class="hover:text-indigo-600 font-semibold">service</a></li>
+        <li><a href="{{ route('services.index') }}" class="hover:text-indigo-600">Services</a></li>
+
         <li><a href="/about" class="hover:text-indigo-600">About</a></li>
         <li><a href="/contact" class="hover:text-indigo-600">Contact</a></li>
         <li><a href="/register" class="hover:text-indigo-600">register</a></li>
