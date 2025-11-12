@@ -2,7 +2,7 @@
 @section('content')
 <section class="bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-center py-16">
     <h1 class="text-4xl font-bold mb-3">Get in Touch</h1>
-    <p class="text-lg">We’d love to hear from yphpou! Send us a message below.</p>
+    <p class="text-lg">We'd love to hear from yphpou! Send us a message below.</p>
   </section>
 
   <!-- 📬 Contact Form -->

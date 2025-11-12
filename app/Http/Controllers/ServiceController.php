@@ -13,7 +13,8 @@ class ServiceController extends Controller
     public function index()
 {
     $services = Service::paginate(6); // 6 per page
-    return view('services', compact('services'));
+    // return view('services', compact('services'));
+     return view('services', compact('services'));
 }
 
     /**
